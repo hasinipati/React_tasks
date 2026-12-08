@@ -77,58 +77,58 @@
 
 
 // task-3
-import React, { Component } from 'react';
-import PropEx from './task2/Props';
-import './App.css';
+// import React, { Component } from 'react';
+// import PropEx from './task2/Props';
+// import './App.css';
 
-let cards = [
-  {
-    url: "https://tse4.mm.bing.net/th/id/OIP.KqzJFc1o7C3COPqb2FAC_gHaJQ?r=0&pid=Api&h=220&P=0"
-  },
-  {
-    url: "https://tse4.mm.bing.net/th/id/OIP.-Jfn8kfLhv1YJ8oX8cje8gHaLH?r=0&pid=Api&h=220&P=0"
-  },
-  {
-    url: "https://tse2.mm.bing.net/th/id/OIP.2H5SRsxjxjRTrUEwQy-S7wHaLH?r=0&pid=Api&h=220&P=0"
-  },
-  {
-    url: "https://tse4.mm.bing.net/th/id/OIP.kA5Zt27qQCdDD5bpi9DicAHaJQ?r=0&pid=Api&h=220&P=0"
-  },
-  {
-    url: "https://tse1.mm.bing.net/th/id/OIP.96LbnTGhu1DXphq8d1bHowHaHa?r=0&pid=Api&h=220&P=0"
-  },
-  {
-    url: "https://m.media-amazon.com/images/M/MV5BZWFiMzEzZTQtZjFiZC00YjhjLTk3Y2QtYzA2MjE4MmRiNzdmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
-  },
-  {
-    url: "https://tse2.mm.bing.net/th/id/OIP.A5Z2PcTo3WunZ1zt8QSIgAHaJQ?r=0&pid=Api&h=220&P=0"
-  },
-   {
-    url: "https://tse3.mm.bing.net/th/id/OIP.IdrH9mQ9cOkeQuBRIVaUBgHaFj?r=0&pid=Api&h=220&P=0"
-  },
-  {
-    url: "https://tse2.mm.bing.net/th/id/OIP.hnCDLy8tTMSvKFj20tWLzgAAAA?r=0&pid=Api&h=220&P=0"
-  }
-  ,
-   {
-    url: "https://tse2.mm.bing.net/th/id/OIP.5DcfTIdM9N7suPh7cSNxoAHaJQ?r=0&pid=Api&h=220&P=0"
-  }
-];
+// let cards = [
+//   {
+//     url: "https://tse4.mm.bing.net/th/id/OIP.KqzJFc1o7C3COPqb2FAC_gHaJQ?r=0&pid=Api&h=220&P=0"
+//   },
+//   {
+//     url: "https://tse4.mm.bing.net/th/id/OIP.-Jfn8kfLhv1YJ8oX8cje8gHaLH?r=0&pid=Api&h=220&P=0"
+//   },
+//   {
+//     url: "https://tse2.mm.bing.net/th/id/OIP.2H5SRsxjxjRTrUEwQy-S7wHaLH?r=0&pid=Api&h=220&P=0"
+//   },
+//   {
+//     url: "https://tse4.mm.bing.net/th/id/OIP.kA5Zt27qQCdDD5bpi9DicAHaJQ?r=0&pid=Api&h=220&P=0"
+//   },
+//   {
+//     url: "https://tse1.mm.bing.net/th/id/OIP.96LbnTGhu1DXphq8d1bHowHaHa?r=0&pid=Api&h=220&P=0"
+//   },
+//   {
+//     url: "https://m.media-amazon.com/images/M/MV5BZWFiMzEzZTQtZjFiZC00YjhjLTk3Y2QtYzA2MjE4MmRiNzdmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+//   },
+//   {
+//     url: "https://tse2.mm.bing.net/th/id/OIP.A5Z2PcTo3WunZ1zt8QSIgAHaJQ?r=0&pid=Api&h=220&P=0"
+//   },
+//    {
+//     url: "https://tse3.mm.bing.net/th/id/OIP.IdrH9mQ9cOkeQuBRIVaUBgHaFj?r=0&pid=Api&h=220&P=0"
+//   },
+//   {
+//     url: "https://tse2.mm.bing.net/th/id/OIP.hnCDLy8tTMSvKFj20tWLzgAAAA?r=0&pid=Api&h=220&P=0"
+//   }
+//   ,
+//    {
+//     url: "https://tse2.mm.bing.net/th/id/OIP.5DcfTIdM9N7suPh7cSNxoAHaJQ?r=0&pid=Api&h=220&P=0"
+//   }
+// ];
 
-export default class App extends Component {
-  render() {
-    return (
-      <div className="card-container">
-  {cards.map((cv, index) => {
-    return (
-      <PropEx
-        key={index}
-        url={cv.url}
-        number={index + 1}
-      />
-    );
-  })}
-</div>
-    );
-  }
-}
+// export default class App extends Component {
+//   render() {
+//     return (
+//       <div className="card-container">
+//   {cards.map((cv, index) => {
+//     return (
+//       <PropEx
+//         key={index}
+//         url={cv.url}
+//         number={index + 1}
+//       />
+//     );
+//   })}
+// </div>
+//     );
+//   }
+// }
