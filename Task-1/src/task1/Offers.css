@@ -1,0 +1,83 @@
+.offers {
+  margin: 60px 9%;
+  padding: 55px 65px;
+  background: linear-gradient(120deg, #351b24, #d75725);
+  color: #fff;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(53, 27, 36, 0.15);
+}
+
+.offers::before {
+  content: "";
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  border: 35px solid rgba(255, 255, 255, 0.06);
+  border-radius: 50%;
+  right: 18%;
+  top: -130px;
+}
+
+.offers h2 {
+  color: #f3c9a9;
+  font-size: 19px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.offers h1 {
+  font-size: 65px;
+  font-weight: 900;
+  margin: 15px 0;
+  color: #f5c18b;
+  letter-spacing: -2px;
+}
+
+.offers p {
+  color: #e8d8d8;
+  font-size: 15px;
+  margin-bottom: 28px;
+  line-height: 1.7;
+}
+
+.offers button {
+  background: #f5c18b;
+  color: #351b24;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.offers button:hover {
+  background: #fff;
+  transform: translateY(-3px);
+}
+
+.offer-emoji {
+  font-size: 125px;
+  z-index: 1;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+  animation: floatFood 3s ease-in-out infinite;
+}
+
+/* @keyframes floatFood {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+} */

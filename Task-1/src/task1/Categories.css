@@ -1,0 +1,30 @@
+.categories {
+  padding: 50px 8%;
+  text-align: center;
+}
+
+.categories h2 {
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+.category-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.category-card {
+  background: #fff4ed;
+  padding: 25px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+}
+
+.category-card h1 {
+  font-size: 45px;
+}

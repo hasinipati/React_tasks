@@ -1,0 +1,322 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  min-height: 100vh;
+}
+
+
+.app {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: background 1s ease;
+  padding: 25px 7%;
+  overflow: hidden;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  padding: 15px 10px;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.1);
+  letter-spacing: 6px;
+}
+
+.tagline {
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+/* MAIN SECTION */
+.main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 15px;
+}
+
+/* CARD */
+.card {
+  width: 100%;
+  max-width: 480px;
+  padding: 45px 40px;
+  border-radius: 25px;
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.35);
+
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.2),
+    inset 0 0 20px rgba(255, 255, 255, 0.08);
+
+  color: white;
+
+  transition: all 0.4s ease;
+
+  animation: cardAppear 1s ease;
+}
+
+/* CARD HOVER */
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* CARD ANIMATION */
+@keyframes cardAppear {
+  from {
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* CARD LABEL */
+.card-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  opacity: 0.85;
+  margin-bottom: 25px;
+}
+
+/* EMOJI */
+.emoji {
+  font-size: 85px;
+  margin-bottom: 15px;
+
+  animation: floating 3s ease-in-out infinite;
+
+  filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.2));
+}
+
+@keyframes floating {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+/* GREETING */
+.greet {
+  font-size: 38px;
+  font-weight: 800;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+/* MESSAGE */
+.message {
+  font-size: 15px;
+  line-height: 1.8;
+  opacity: 0.9;
+  max-width: 340px;
+  margin: 0 auto;
+}
+
+/* DIVIDER */
+.divider {
+  border: none;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.4);
+  margin: 30px 0;
+}
+
+/* DATE AND TIME SECTION */
+.info {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+/* INFO BOX */
+.info-box {
+  flex: 1;
+  padding: 18px 10px;
+  border-radius: 15px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  transition: all 0.3s ease;
+}
+
+/* INFO HOVER */
+.info-box:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.05);
+}
+
+/* INFO LABEL */
+.info-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* INFO VALUE */
+.info-value {
+  font-size: 18px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* BUTTON */
+.btn {
+  width: 100%;
+  padding: 16px 20px;
+  border: none;
+  border-radius: 50px;
+
+  background: white;
+  color: #6d28d9;
+
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* BUTTON HOVER */
+.btn:hover {
+  transform: translateY(-4px) scale(1.03);
+  background: #f1f5f9;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+/* TABLET RESPONSIVE */
+@media (max-width: 768px) {
+
+  .app {
+    padding: 20px 4%;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .tagline {
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  .card {
+    max-width: 430px;
+    padding: 40px 25px;
+  }
+
+  .greet {
+    font-size: 32px;
+  }
+
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 480px) {
+
+  .app {
+    padding: 15px;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .logo {
+    font-size: 25px;
+  }
+
+  .tagline {
+    font-size: 9px;
+  }
+
+  .main {
+    padding: 30px 5px;
+  }
+
+  .card {
+    padding: 35px 20px;
+    border-radius: 20px;
+  }
+
+  .card-label {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .emoji {
+    font-size: 65px;
+  }
+
+  .greet {
+    font-size: 28px;
+  }
+
+  .message {
+    font-size: 13px;
+  }
+
+  .info {
+    flex-direction: column;
+  }
+
+  .info-box {
+    padding: 15px;
+  }
+
+  .info-value {
+    font-size: 17px;
+  }
+
+  .btn {
+    font-size: 11px;
+    padding: 14px;
+  }
+
+}
